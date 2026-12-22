@@ -44,6 +44,14 @@ I'm passionate about technology, programming and creating innovative projects.
 - Database Management Systems (DBMS)
 - Operating Systems
 - Computer Networks
+- 
+  ## 📊 GITHUB STATISTICS
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=BHOGAVENNELA&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BHOGAVENNELA&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+</p>
 
 🎯 My Goals
 
@@ -55,5 +63,11 @@ I'm passionate about technology, programming and creating innovative projects.
 💖 My Coding Journey
 
 "Small steps every day, big dreams for tomorrow."
+
+## 👀 PROFILE VISITORS
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=BHOGAVENNELA&label=Profile%20Views&color=6C3483&style=flat" />
+</p>
 
 Thank you for visiting my profile! 🌸
