@@ -164,7 +164,7 @@ HTML • CSS
 🌸 My Contribution Graph
 
 <div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=BHOGAVENNELA&bg_color=10070C&color=E5B5C7&line=C77B9B&point=F8F0F3&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity"/></div>
-## 🤍 Connect With Me
+
 
 💌 Connect With Me
 
